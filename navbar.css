@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; 
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+
+.menu {
+  background-color: #ffffff;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  border-bottom: 1px solid #cccccc;
+  z-index: 100;
+}
+
+.contenedor-menu {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.logo img {
+  height: 60px;
+  display: block;
+}
+
+.lista-enlaces {
+  list-style: none;
+  display: flex;
+}
+
+.lista-enlaces li {
+  margin-left: 20px;
+}
+
+.lista-enlaces li a {
+  text-decoration: none;
+  color: #444444;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.lista-enlaces li a:hover {
+  color: #cc0000;
+}
+
+
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("fondo.png");
+  background-size: cover;
+  background-position: center;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  margin-top: 80px;
+  padding: 20px;
+}
+
+.contenido-banner {
+  max-width: 650px;
+}
+
+.contenido-banner h1 {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.contenido-banner p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.boton-banner {
+  background-color: #cc0000;
+  color: white;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.boton-banner:hover {
+  background-color: #990000;
+}
+
+
+.seccion {
+  padding: 70px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.fondo-gris {
+  background-color: #f4f4f4;
+  max-width: 100%;
+}
+
+.seccion h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 35px;
+  color: #222222;
+}
+
+
+.caja-nosotros {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.tarjeta {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #dddddd;
+  border-left: 5px solid #cc0000;
+  border-radius: 5px;
+}
+
+.tarjeta h3 {
+  margin-bottom: 10px;
+  color: #222222;
+}
+
+.tarjeta p {
+  line-height: 1.5;
+  color: #555555;
+}
+
+
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.foto-card {
+  background-color: white;
+  width: 245px;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.foto-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.texto-card {
+  padding: 15px;
+}
+
+.texto-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.texto-card p {
+  font-size: 14px;
+  color: #551818;
+  line-height: 1.4;
+}
+
+.seccion-contacto {
+  background-color: #e6e6e6;
+  padding-bottom: 60px;
+  scroll-margin-top: 80px; /* Evita que el menu fijo tape el titulo */
+}
+
+.titulo-contacto {
+  background-color: #991c1c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-bottom: 40px;
+}
+
+.titulo-contacto h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+.caja-formulario {
+  background-color: #889697;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.caja-formulario label {
+  display: block;
+  color: #0b191b;
+  font-weight: bold;
+  margin-bottom: 5px;
+  font-size: 15px;
+}
+
+.caja-formulario input,
+.caja-formulario textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.boton-enviar {
+  width: 100%;
+  background-color: #061a06;
+  color: white;
+  border: none;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.boton-enviar:hover {
+  background-color: #317a31;
+}
+
+
+.footer {
+  background-color: #222222;
+  color: #cccccc;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+.autor {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+
+@media (max-width: 768px) {
+  .contenedor-menu {
+    flex-direction: column;
+  }
+  .lista-enlaces {
+    margin-top: 10px;
+  }
+  .lista-enlaces li {
+    margin: 0 10px;
+  }
+  .banner {
+    margin-top: 110px;
+    height: auto;
+    padding: 80px 20px;
+  }
+  .caja-formulario {
+    margin: 0 20px;
+  }
+}
